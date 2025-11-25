@@ -1,0 +1,12 @@
+# Compiled files
+*.class
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+
+# Temporary files
+*.txt~
+*.swp
